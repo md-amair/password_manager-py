@@ -73,11 +73,11 @@ Startup → Auth (bcrypt) → Menu Loop → Operations → Persist (JSON) → Ex
 
 ## Programming Concepts
 
-**Object-Oriented Programming:** Encapsulation, separation of concerns, dependency injection
-**Design Patterns:** Controller pattern, Strategy pattern, Template method pattern
-**Security Principles:** Defense in depth, principle of least privilege, fail-safe defaults
-**Data Structures:** Dictionaries for credentials, lists for collections, UUIDs for unique identifiers
-**Functional Programming:** Pure functions, immutability constraints, side-effect isolation
+**Object-Oriented Programming:** Encapsulation, separation of concerns, dependency injection.
+**Design Patterns:** Controller pattern, Strategy pattern, Template method pattern.
+**Security Principles:** Defense in depth, principle of least privilege, fail-safe defaults.
+**Data Structures:** Dictionaries for credentials, lists for collections, UUIDs for unique identifiers.
+**Functional Programming:** Pure functions, immutability constraints, side-effect isolation.
 
 ## Project Metrics
 
